@@ -1,0 +1,16 @@
+Tarefa,Etapa,Prazo,Horas,Prioridade,Status,Depende de,Objetivo
+Definir público e critérios do portfólio,1. Preparação,2027-01-05,2,Alta,Não iniciada,,Montar um portfólio de UX/UI com 3 projetos
+Selecionar os 3 projetos,1. Preparação,2027-01-07,2,Alta,Não iniciada,Definir público e critérios do portfólio,Montar um portfólio de UX/UI com 3 projetos
+Definir a estrutura do estudo de caso,1. Preparação,2027-01-09,3,Alta,Não iniciada,Selecionar os 3 projetos,Montar um portfólio de UX/UI com 3 projetos
+Projeto 1 - Reunir pesquisa e evidências,2. Projeto 1,2027-01-14,4,Alta,Não iniciada,Definir a estrutura do estudo de caso,Montar um portfólio de UX/UI com 3 projetos
+Projeto 1 - Escrever o estudo de caso,2. Projeto 1,2027-01-16,3,Alta,Não iniciada,Projeto 1 - Reunir pesquisa e evidências,Montar um portfólio de UX/UI com 3 projetos
+Projeto 1 - Finalizar as telas,2. Projeto 1,2027-01-23,6,Média,Não iniciada,Projeto 1 - Escrever o estudo de caso,Montar um portfólio de UX/UI com 3 projetos
+Projeto 2 - Reunir pesquisa e evidências,3. Projeto 2,2027-01-28,4,Alta,Não iniciada,Definir a estrutura do estudo de caso,Montar um portfólio de UX/UI com 3 projetos
+Projeto 2 - Escrever o estudo de caso,3. Projeto 2,2027-01-30,3,Alta,Não iniciada,Projeto 2 - Reunir pesquisa e evidências,Montar um portfólio de UX/UI com 3 projetos
+Projeto 2 - Finalizar as telas,3. Projeto 2,2027-02-06,6,Média,Não iniciada,Projeto 2 - Escrever o estudo de caso,Montar um portfólio de UX/UI com 3 projetos
+Projeto 3 - Reunir pesquisa e evidências,4. Projeto 3,2027-02-11,4,Média,Não iniciada,Definir a estrutura do estudo de caso,Montar um portfólio de UX/UI com 3 projetos
+Projeto 3 - Escrever o estudo de caso,4. Projeto 3,2027-02-13,3,Média,Não iniciada,Projeto 3 - Reunir pesquisa e evidências,Montar um portfólio de UX/UI com 3 projetos
+Projeto 3 - Finalizar as telas,4. Projeto 3,2027-02-20,6,Média,Não iniciada,Projeto 3 - Escrever o estudo de caso,Montar um portfólio de UX/UI com 3 projetos
+Publicar o portfólio em uma página,5. Publicação,2027-02-23,2,Alta,Não iniciada,Projeto 3 - Finalizar as telas,Montar um portfólio de UX/UI com 3 projetos
+Pedir feedback a 2 pessoas,5. Publicação,2027-02-24,1,Alta,Não iniciada,Publicar o portfólio em uma página,Montar um portfólio de UX/UI com 3 projetos
+Aplicar os ajustes do feedback,5. Publicação,2027-02-27,4,Alta,Não iniciada,Pedir feedback a 2 pessoas,Montar um portfólio de UX/UI com 3 projetos
